@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Yutel AI">
+  <rect width="32" height="32" rx="8" fill="#081321"/>
+  <path fill="#2162C5" d="M3.6 21.6h21.4l-1.5 2.6H5.2z"/>
+  <rect x="6.2" y="6.5" width="14.2" height="15.3" rx="2.3" fill="#2162C5"/>
+  <path fill="#F5F8FC" d="M10.35 10.2 16.55 14.15 10.35 18.1z"/>
+  <rect x="19.15" y="7.15" width="3.45" height="13.15" fill="#54B8F5"/>
+  <path fill="#54B8F5" d="M19.15 7.15h3.45L20.87 4.35z"/>
+</svg>
